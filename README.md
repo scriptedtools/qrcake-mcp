@@ -1,5 +1,7 @@
 # QR Cake MCP server, Claude plugin and API examples
 
+[![MCP Badge](https://lobehub.com/badge/mcp/scriptedtools-qrcake-mcp?style=for-the-badge)](https://lobehub.com/mcp/scriptedtools-qrcake-mcp)
+
 [QR Cake](https://qrcake.com/) is a dynamic QR code generator. A QR Cake code points at a short link, so you can change where it goes after it is printed, [see how often and where it is scanned](https://qrcake.com/qr-code-tracking), and keep it working: [codes on the free plan do not expire](https://qrcake.com/qr-code-generator-no-expiry).
 
 This repository holds everything needed to use QR Cake from an AI assistant or from your own code:
